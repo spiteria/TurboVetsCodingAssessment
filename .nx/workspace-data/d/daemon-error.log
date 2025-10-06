@@ -1,0 +1,26 @@
+Daemon process terminated and closed the connection
+
+Messages from the log:
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '\\\\.\\pipe\\nx\\C:\\Users\\spite\\AppData\\Local\\Temp\\0aa7dd6e11ddb35e94a4\\d.sock',
+  port: -1
+}
+
+Node.js v24.7.0
+[NX v21.6.2 Daemon Server] - 2025-10-02T12:42:53.400Z - Closed a connection. Number of open connections: 4
+[NX v21.6.2 Daemon Server] - 2025-10-02T12:42:53.401Z - Closed a connection. Number of open connections: 3
+[NX v21.6.2 Daemon Server] - 2025-10-02T12:42:53.401Z - Closed a connection. Number of open connections: 2
+[NX v21.6.2 Daemon Server] - 2025-10-02T12:42:53.401Z - Closed a connection. Number of open connections: 1
+[NX v21.6.2 Daemon Server] - 2025-10-02T12:42:53.401Z - Closed a connection. Number of open connections: 0
+[NX v21.6.2 Daemon Server] - 2025-10-02T12:42:53.401Z - [WATCHER]: Stopping the watcher for C:\Users\spite\OneDrive\Documents\TurboVetsCodingAssessment (sources)
+[NX v21.6.2 Daemon Server] - 2025-10-02T12:42:53.401Z - [WATCHER]: Stopping the watcher for C:\Users\spite\OneDrive\Documents\TurboVetsCodingAssessment (outputs)
+[NX v21.6.2 Daemon Server] - 2025-10-02T12:42:53.403Z - Server stopped because: "this process is no longer the current daemon (native)"
+
+
+
+More information: c:\Users\spite\OneDrive\Documents\TurboVetsCodingAssessment\.nx\workspace-data\d\daemon.log

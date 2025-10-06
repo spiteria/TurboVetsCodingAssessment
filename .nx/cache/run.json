@@ -1,0 +1,32 @@
+{
+  "run": {
+    "command": "nx run backend:build:production",
+    "startTime": "2025-10-06T23:02:42.900Z",
+    "endTime": "2025-10-06T23:02:42.967Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "database:build",
+      "target": "build",
+      "projectName": "database",
+      "hash": "4936233931424811862",
+      "startTime": "2025-10-06T23:02:42.918Z",
+      "endTime": "2025-10-06T23:02:42.948Z",
+      "params": "",
+      "cacheStatus": "local-cache-hit",
+      "status": 0
+    },
+    {
+      "taskId": "backend:build",
+      "target": "build",
+      "projectName": "backend",
+      "hash": "4991443808865325843",
+      "startTime": "2025-10-06T23:02:42.952Z",
+      "endTime": "2025-10-06T23:02:42.966Z",
+      "params": "",
+      "cacheStatus": "local-cache-hit",
+      "status": 0
+    }
+  ]
+}

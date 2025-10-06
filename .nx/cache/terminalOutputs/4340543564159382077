@@ -1,0 +1,22 @@
+Compiling TypeScript files for project "database"...
+[1m[31m[96m/Users/spite/OneDrive/Documents/TurboVetsCodingAssessment/database/src/lib/database.ts[0m:[93m46[0m:[93m89[0m - [91merror[0m[90m TS2344: [0mType 'T' does not satisfy the constraint 'QueryResultRow'.[39m[22m
+[1m[31m[39m[22m
+[1m[31m[7m46[0m export async function query<T = any>(text: string, params?: any[]): Promise<QueryResult<T>> {[39m[22m
+[1m[31m[7m  [0m [91m                                                                                        ~[0m[39m[22m
+[1m[31m[39m[22m
+[1m[31m  [96m/Users/spite/OneDrive/Documents/TurboVetsCodingAssessment/database/src/lib/database.ts[0m:[93m46[0m:[93m29[0m[39m[22m
+[1m[31m    [7m46[0m export async function query<T = any>(text: string, params?: any[]): Promise<QueryResult<T>> {[39m[22m
+[1m[31m    [7m  [0m [96m                            ~~~~~~~[0m[39m[22m
+[1m[31m    This type parameter might need an `extends QueryResultRow` constraint.[39m[22m
+[1m[31m[96m/Users/spite/OneDrive/Documents/TurboVetsCodingAssessment/database/src/lib/database.ts[0m:[93m48[0m:[93m21[0m - [91merror[0m[90m TS2344: [0mType 'T' does not satisfy the constraint 'QueryResultRow'.[39m[22m
+[1m[31m[39m[22m
+[1m[31m[7m48[0m   return pool.query<T>(text, params);[39m[22m
+[1m[31m[7m  [0m [91m                    ~[0m[39m[22m
+[1m[31m[39m[22m
+[1m[31m  [96m/Users/spite/OneDrive/Documents/TurboVetsCodingAssessment/database/src/lib/database.ts[0m:[93m46[0m:[93m29[0m[39m[22m
+[1m[31m    [7m46[0m export async function query<T = any>(text: string, params?: any[]): Promise<QueryResult<T>> {[39m[22m
+[1m[31m    [7m  [0m [96m                            ~~~~~~~[0m[39m[22m
+[1m[31m    This type parameter might need an `extends QueryResultRow` constraint.[39m[22m
+[1m[31m[39m[22m
+
+[2m..\dist\database\README.md[22m

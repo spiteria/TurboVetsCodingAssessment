@@ -1,0 +1,458 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.6.2",
+  "pathMappings": {
+    "@task-management/database": [
+      "libs/src/index.ts"
+    ],
+    "database": [
+      "database/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/eslint/plugin",
+      "options": {
+        "targetName": "lint"
+      }
+    },
+    {
+      "name": "@nx/vite/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "testTargetName": "test",
+        "serveTargetName": "serve",
+        "devTargetName": "dev",
+        "previewTargetName": "preview",
+        "serveStaticTargetName": "serve-static",
+        "typecheckTargetName": "typecheck",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps"
+      }
+    },
+    {
+      "name": "@nx/cypress/plugin",
+      "options": {
+        "targetName": "e2e",
+        "openTargetName": "open-cypress",
+        "componentTestingTargetName": "component-test",
+        "ciTargetName": "e2e-ci"
+      }
+    },
+    {
+      "name": "@nx/webpack/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "serveTargetName": "serve",
+        "previewTargetName": "preview",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps",
+        "serveStaticTargetName": "serve-static"
+      }
+    },
+    {
+      "name": "@nx/jest/plugin",
+      "options": {
+        "targetName": "test"
+      }
+    }
+  ],
+  "fileMap": {
+    "projectFileMap": {
+      "backend-e2e": [
+        {
+          "file": "backend-e2e/eslint.config.mjs",
+          "hash": "9036454466467975933"
+        },
+        {
+          "file": "backend-e2e/jest.config.ts",
+          "hash": "11549239295235047736"
+        },
+        {
+          "file": "backend-e2e/project.json",
+          "hash": "15012697923634520997"
+        },
+        {
+          "file": "backend-e2e/src/backend/backend.spec.ts",
+          "hash": "4579662685003779048",
+          "deps": [
+            "npm:axios"
+          ]
+        },
+        {
+          "file": "backend-e2e/src/support/global-setup.ts",
+          "hash": "10817858795115919263",
+          "deps": [
+            "npm:@nx/node"
+          ]
+        },
+        {
+          "file": "backend-e2e/src/support/global-teardown.ts",
+          "hash": "14210317125869451873",
+          "deps": [
+            "npm:@nx/node"
+          ]
+        },
+        {
+          "file": "backend-e2e/src/support/test-setup.ts",
+          "hash": "15521797170623961900",
+          "deps": [
+            "npm:axios"
+          ]
+        },
+        {
+          "file": "backend-e2e/tsconfig.json",
+          "hash": "2346920493880922870"
+        },
+        {
+          "file": "backend-e2e/tsconfig.spec.json",
+          "hash": "14226830188665428950"
+        }
+      ],
+      "database": [
+        {
+          "file": "database/README.md",
+          "hash": "9759918918454671098"
+        },
+        {
+          "file": "database/eslint.config.mjs",
+          "hash": "9750370578825815921",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "database/jest.config.ts",
+          "hash": "6302478032408409700"
+        },
+        {
+          "file": "database/package.json",
+          "hash": "16573581714966469203",
+          "deps": [
+            "npm:pg",
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "database/project.json",
+          "hash": "654841618943340732"
+        },
+        {
+          "file": "database/src/index.ts",
+          "hash": "14888547845844273142"
+        },
+        {
+          "file": "database/src/lib/database.spec.ts",
+          "hash": "12018350641994791561"
+        },
+        {
+          "file": "database/src/lib/database.ts",
+          "hash": "7359317065646903957",
+          "deps": [
+            "npm:pg"
+          ]
+        },
+        {
+          "file": "database/tsconfig.json",
+          "hash": "10148903843036702529"
+        },
+        {
+          "file": "database/tsconfig.lib.json",
+          "hash": "14539327243516648733"
+        },
+        {
+          "file": "database/tsconfig.spec.json",
+          "hash": "5394994266788668641"
+        }
+      ],
+      "frontend-e2e": [
+        {
+          "file": "frontend-e2e/cypress.config.ts",
+          "hash": "5205584991761447279",
+          "deps": [
+            "npm:@nx/cypress",
+            "npm:cypress"
+          ]
+        },
+        {
+          "file": "frontend-e2e/eslint.config.mjs",
+          "hash": "17824390293590849408",
+          "deps": [
+            "npm:eslint-plugin-cypress"
+          ]
+        },
+        {
+          "file": "frontend-e2e/project.json",
+          "hash": "15059273554726147968"
+        },
+        {
+          "file": "frontend-e2e/src/e2e/app.cy.ts",
+          "hash": "5906786348823687945"
+        },
+        {
+          "file": "frontend-e2e/src/fixtures/example.json",
+          "hash": "11785586596216172004"
+        },
+        {
+          "file": "frontend-e2e/src/support/app.po.ts",
+          "hash": "11157016311132186162"
+        },
+        {
+          "file": "frontend-e2e/src/support/commands.ts",
+          "hash": "6408592624158157338"
+        },
+        {
+          "file": "frontend-e2e/src/support/e2e.ts",
+          "hash": "1054106023200826784"
+        },
+        {
+          "file": "frontend-e2e/tsconfig.json",
+          "hash": "4966899981699294432"
+        }
+      ],
+      "libs": [
+        {
+          "file": "libs/README.md",
+          "hash": "18016438627193040335"
+        },
+        {
+          "file": "libs/eslint.config.mjs",
+          "hash": "9750370578825815921",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/jest.config.ts",
+          "hash": "17863417017829430141"
+        },
+        {
+          "file": "libs/package.json",
+          "hash": "1803339644210132938",
+          "deps": [
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "libs/project.json",
+          "hash": "7910997297152495946"
+        },
+        {
+          "file": "libs/src/index.ts",
+          "hash": "17589477408981871779"
+        },
+        {
+          "file": "libs/src/lib/libs.spec.ts",
+          "hash": "18317603838317112590"
+        },
+        {
+          "file": "libs/src/lib/libs.ts",
+          "hash": "5711823690029332260"
+        },
+        {
+          "file": "libs/tsconfig.json",
+          "hash": "10148903843036702529"
+        },
+        {
+          "file": "libs/tsconfig.lib.json",
+          "hash": "14539327243516648733"
+        },
+        {
+          "file": "libs/tsconfig.spec.json",
+          "hash": "5394994266788668641"
+        }
+      ],
+      "frontend": [
+        {
+          "file": "frontend/eslint.config.mjs",
+          "hash": "6286113312110665026",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "frontend/index.html",
+          "hash": "2323699249478598756"
+        },
+        {
+          "file": "frontend/project.json",
+          "hash": "11389205431730976346"
+        },
+        {
+          "file": "frontend/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "frontend/src/app/app.module.css",
+          "hash": "8887387885984320532"
+        },
+        {
+          "file": "frontend/src/app/app.spec.tsx",
+          "hash": "15198245222472965612",
+          "deps": [
+            "npm:@testing-library/react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "frontend/src/app/app.tsx",
+          "hash": "13016597669077160099",
+          "deps": [
+            "npm:react",
+            "libs"
+          ]
+        },
+        {
+          "file": "frontend/src/app/nx-welcome.tsx",
+          "hash": "14708174282304233720"
+        },
+        {
+          "file": "frontend/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "frontend/src/main.tsx",
+          "hash": "6494962159756833686",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "frontend/src/styles.css",
+          "hash": "5195668842064076916"
+        },
+        {
+          "file": "frontend/tsconfig.app.json",
+          "hash": "13403476513633183731"
+        },
+        {
+          "file": "frontend/tsconfig.json",
+          "hash": "8372035408268418786"
+        },
+        {
+          "file": "frontend/tsconfig.spec.json",
+          "hash": "11887952472848760817"
+        },
+        {
+          "file": "frontend/vite.config.ts",
+          "hash": "11789996756071785572",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react",
+            "npm:@nx/vite"
+          ]
+        }
+      ],
+      "backend": [
+        {
+          "file": "backend/eslint.config.mjs",
+          "hash": "9036454466467975933"
+        },
+        {
+          "file": "backend/jest.config.ts",
+          "hash": "16609340234475223037"
+        },
+        {
+          "file": "backend/project.json",
+          "hash": "14919295837650657821"
+        },
+        {
+          "file": "backend/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "backend/src/main.ts",
+          "hash": "17773914587814559191",
+          "deps": [
+            "npm:express",
+            "npm:cors",
+            "npm:helmet",
+            "npm:dotenv",
+            "npm:bcryptjs",
+            "npm:jsonwebtoken",
+            "npm:zod",
+            "database"
+          ]
+        },
+        {
+          "file": "backend/tsconfig.app.json",
+          "hash": "12962132726265299463"
+        },
+        {
+          "file": "backend/tsconfig.json",
+          "hash": "9420862676426701392"
+        },
+        {
+          "file": "backend/tsconfig.spec.json",
+          "hash": "5394994266788668641"
+        },
+        {
+          "file": "backend/webpack.config.js",
+          "hash": "2579993960123105003",
+          "deps": [
+            "npm:@nx/webpack"
+          ]
+        }
+      ]
+    },
+    "nonProjectFiles": [
+      {
+        "file": ".gitignore",
+        "hash": "16023894880854878455"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "14688272390704683536"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": ".vscode/launch.json",
+        "hash": "15087956415758002850"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "8944620160701465"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "6870352021923392442"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": "nx.json",
+        "hash": "18042725237750885003"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "9467345106557405724"
+      },
+      {
+        "file": "package.json",
+        "hash": "11468380987887614952"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "6458296069824164482"
+      },
+      {
+        "file": "vitest.workspace.ts",
+        "hash": "4665328684042819579"
+      }
+    ]
+  },
+  "externalNodesHash": "13498163652900459936"
+}
